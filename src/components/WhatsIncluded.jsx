@@ -19,8 +19,9 @@ const ITEMS = [
     icon: CalendarClock,
     title: 'Your schedule, handled',
     text: 'We keep your timings on track so the day moves smoothly.',
-    photo: null,
-    tone: 'bg-blush-200',
+    photo: Bridal,
+    alt: 'A bride on the phone in her beaded gown and veil, holding her bouquet',
+    position: 'object-top',
   },
   {
     icon: Shirt,
@@ -34,8 +35,9 @@ const ITEMS = [
     icon: Zap,
     title: 'Last-minute requests',
     text: 'Something unexpected comes up? Tell us, and consider it dealt with.',
-    photo: null,
-    tone: 'bg-blush-300',
+    photo: BlockOne,
+    alt: 'Two assistants helping a bride lift her gown as she walks',
+    position: 'object-top',
   },
   {
     icon: ShoppingBag,
@@ -49,8 +51,9 @@ const ITEMS = [
     icon: Heart,
     title: 'Calm, start to finish',
     text: 'You stay in the moment. We stay quietly in the background.',
-    photo: null,
-    tone: 'bg-blush-200',
+    photo: BlockTwo,
+    alt: 'A bridesmaid helping a bride with her ball gown by a window',
+    position: 'object-top',
   },
 ]
 
