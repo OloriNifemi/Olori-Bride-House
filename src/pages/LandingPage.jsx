@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router'
 import Hero from '../components/Hero'
+import WhatsIncluded from '../components/WhatsIncluded'
 import ServicesPricing from '../components/ServicesPricing'
+import Faq from '../components/Faq'
 import ConsultationSection from '../components/ConsultationSection'
 
 export default function LandingPage() {
@@ -20,13 +22,14 @@ export default function LandingPage() {
 
   return (
     <>
-      <div className="mx-auto max-w-[1120px] px-6"> 
+      <div className="mx-auto max-w-[1120px] px-6">
         <Hero onViewPricing={() => setTab('pricing')} />
       </div>
 
+      <WhatsIncluded />
       <ServicesPricing tab={tab} onTabChange={setTab} />
+      <Faq />
       <ConsultationSection />
     </>
   )
 }
-
