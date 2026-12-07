@@ -20,7 +20,7 @@ export default function LandingPage() {
 
   return (
     <>
-      <div className="mx-auto max-w-[1120px] px-6">
+      <div className="mx-auto max-w-[1120px] px-6"> 
         <Hero onViewPricing={() => setTab('pricing')} />
       </div>
 
@@ -29,3 +29,4 @@ export default function LandingPage() {
     </>
   )
 }
+

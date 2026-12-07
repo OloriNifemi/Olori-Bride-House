@@ -10,7 +10,7 @@ export default function Hero({ onViewPricing }) {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="grid items-center gap-10 pb-16 pt-8 sm:pt-12 lg:grid-cols-[1.1fr_1fr] lg:gap-0 lg:pb-24"
+      className="grid items-center bg-red-500gap-10 pb-16 pt-8 sm:pt-12 lg:grid-cols-[1.1fr_1fr] lg:gap-0 lg:pb-24"
     >
       {/* Text panel */}
       <div className="rounded-r-[4rem] bg-blush-100 px-6 py-12 sm:px-12 sm:py-16 lg:rounded-r-full lg:pb-28 lg:pl-12 lg:pr-28 lg:pt-24 xl:pl-14 xl:pr-36">
